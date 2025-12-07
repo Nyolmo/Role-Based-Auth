@@ -1,0 +1,45 @@
+# Core framework
+Django==5.0.3
+djangorestframework==3.15.1
+
+# Authentication & JWT
+djangorestframework-simplejwt==5.3.1
+
+# Database drivers
+psycopg2  # Postgres
+dj-database-url==2.1.0   # Parse DATABASE_URL envs
+
+# CORS & security
+django-cors-headers==4.3.1
+django-environ==0.11.2   # .env support
+
+# Async tasks & queues
+celery==5.3.6
+redis==5.0.4
+
+# Email & notifications
+django-anymail[sendgrid]==10.3   # flexible email backends
+# (or use django-ses / django-mailgun depending on provider)
+
+# Observability
+django-structlog==5.0.0   # structured logging
+opentelemetry-api==1.24.0
+opentelemetry-sdk==1.24.0
+opentelemetry-exporter-otlp==1.24.0
+
+# Testing & quality
+pytest==8.2.0
+pytest-django==4.8.0
+factory-boy==3.3.0
+coverage==7.5.0
+black==24.4.2
+ruff==0.4.5
+mypy==1.10.0
+
+# Frontend integration helpers
+django-cors-headers==4.3.1
+whitenoise==6.6.0   # static files in prod
+
+# Deployment & ops
+gunicorn==22.0.0
+uvicorn==0.29.0     # if you want ASGI
